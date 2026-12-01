@@ -18,6 +18,17 @@ window.SITE = {
   address: "Opposite Hascol Pump, Rajapur, Khanewal Road, Multan",
   mapQuery: "Hascol Pump Rajapur Khanewal Road Multan",
 
+  /* ---------- GOOGLE REVIEWS ----------
+     googleReviewUrl: Google Business > "Ask for reviews" wala link (g.page/r/.../review)
+     googleMapsUrl:   Google Maps par business ka link
+     trustindexId:    Trustindex widget code mein loader.js? ke baad wala ID
+     Khali chhorein to button Google Maps search khol dega aur widget nahi dikhega. */
+  reviews: {
+    googleReviewUrl: "",
+    googleMapsUrl: "",
+    trustindexId: ""
+  },
+
   /* ---------- CLEANING RATES (Rs) — apne rates daal dein ---------- */
   cleaning: {
     perPlate: 120,        // ek plate ka rate

@@ -94,5 +94,17 @@
   $("#phoneList").innerHTML = S.phones.map(p => `<li><span>${p.label}</span><a href="tel:${p.number.replace(/\s/g, "")}">${p.number}</a></li>`).join("");
   $$("[data-site=address]").forEach(el => el.textContent = S.address);
   $("#mapFrame").src = "https://maps.google.com/maps?q=" + encodeURIComponent(S.mapQuery) + "&z=15&output=embed";
+  /* ---------- google reviews ---------- */
+  const R = S.reviews || {};
+  const mapsSearch = "https://www.google.com/maps/search/" + encodeURIComponent(S.name + " " + S.mapQuery);
+  $("#revRead").href = R.googleMapsUrl || mapsSearch;
+  $("#revWrite").href = R.googleReviewUrl || R.googleMapsUrl || mapsSearch;
+  if (R.trustindexId) {
+    const box = $("#revWidget"), sc = document.createElement("script");
+    sc.src = "https://cdn.trustindex.io/loader.js?" + encodeURIComponent(R.trustindexId);
+    sc.async = true; sc.defer = true;
+    box.hidden = false; box.appendChild(sc);
+  }
+
   $("#yr").textContent = new Date().getFullYear();
 })();
