@@ -299,7 +299,8 @@ legend small{font:500 .82rem var(--body);text-transform:none;color:var(--muted);
 .addr{color:#c3ccdc}
 .phones{list-style:none;padding:0;margin:1.5rem 0 2rem}
 .phones li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.95rem}
-.phones a{font:800 1.3rem var(--display);letter-spacing:.06em;text-decoration:none;color:var(--gold)}
+.phones a{font:800 1.3rem var(--display);letter-spacing:.06em;text-decoration:none;color:var(--gold);white-space:nowrap}
+.phones li{align-items:center}
 .phones span{color:#9fb0cc}
 .contact-btns{display:flex;gap:.7rem;flex-wrap:wrap}
 .contact-btns .btn-line{border-color:#fff;color:#fff}
